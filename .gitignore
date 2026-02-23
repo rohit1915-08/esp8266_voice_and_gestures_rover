@@ -1,0 +1,23 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ML Models & Audio
+model/
+*.bin
+*.pth
+*.onnx
+*.pb
+*.mdl
+*.fst
+*.wav
